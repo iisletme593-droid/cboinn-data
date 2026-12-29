@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T11:42:17.170Z",
+  "updatedAt": "2026-12-29T19:11:54.983Z",
   "count": 40,
   "whales": [
     {
       "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
       "dir": "sell",
-      "amount": 1912348.779294,
-      "usd": 10259.746108323194,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "5iXBM1CkbcZZckz65891Yn1C3hsvH8WGVVhf8wkYWMCfjbnTWiHmR94NVFpZb63wiCunj8EqEZr2VHzuHQG1FMJC",
-      "ts": 1798527178000
+      "amount": 5333086.163795,
+      "usd": 7729.431706150347,
+      "trader": "AoGefnxF5CbZvbd2cvxv4Ex1E5j86dqEjehazRuMcMFe",
+      "txHash": "3XexSe1ri8R3t3UDrQEjxbX9RxRiV7e3kcfTMm8nwSy8GtjmkcZaxJ6DAdummQ7LY8R1qiyLnPEpZnRFC15MGvTS",
+      "ts": 1798569211000
     },
     {
       "chain": "solana",
@@ -26,157 +26,36 @@
     },
     {
       "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 3013367.291847,
-      "usd": 5955.963139092112,
-      "trader": "BNbF7qM8YFNou7Wbi8FTj86665VqyQTb8AmaFjf2VDbG",
-      "txHash": "uEUcii6AiDaiLezCLipcLMXdvnZqcfPRmPwHov571CCBUdhYEzxBeiVc2iAYFXmri2qWUHcDQ64q9UsRNS2Ax9a",
-      "ts": 1798528813000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 4631434.298517,
-      "usd": 5953.030855548917,
-      "trader": "EiMZMBtsE12DpF7zFh1GpCF1RPL6Ke8tAaQqkp5F4EPV",
-      "txHash": "5SvmkiEcbD4PKFwPyTNbMEhaqFbbsUkJ2iqDqGTWEULN64bwiQfCkc9YQ8b4cCebiV3awvfoUTGYRcu3zEBobt3v",
-      "ts": 1798528273000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 9482490.243942,
-      "usd": 5949.56318709098,
-      "trader": "8XonnLBp3iS5RxsEwpiyRRXgDSJrNrpFMVp9CfHCqfmA",
-      "txHash": "Fmx3uTeq346YSoQ3kkmhZc2CSe8MvNnAt7uUiUrMwxu2Je8YifC9XNzA614hJLTYbzRDWsJeMXygydu3yoCfFMb",
-      "ts": 1798528790000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 6492442.869735,
-      "usd": 5947.847904898098,
-      "trader": "9iY2TioiM7nz4KzaSPivEHeEeHRrR5aUAHSPTDbyQRCh",
-      "txHash": "2vFh87TSpbfVB3nozHgJUztJZiki3Weosm9PTUZJow6yPek9RF6kQ9sponFf74QJpemCovKi2rVtduMwgSx6eT66",
-      "ts": 1798528792000
+      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "symbol": "KMNO",
+      "dir": "sell",
+      "amount": 323720.212449,
+      "usd": 5809.428436754627,
+      "trader": "8oArkPfAWpEGkc96QsgYweM2x4i6qzHkpFgioGNr5r9B",
+      "txHash": "2PCRDxtPgBZV73D5p8ByAo27fWAsbgxngAxMRHEkqH6p7vzQwXNFK5KvmEKuHhKfxHys3kKpYUpaa2x1H6F3eApp",
+      "ts": 1798547581000
     },
     {
       "chain": "solana",
       "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
       "symbol": "2027",
-      "dir": "buy",
-      "amount": 5005615.041704,
-      "usd": 5932.716208325303,
-      "trader": "uatQWmjrJaix7x1fbuPXyYGeFKCrypG96HvXJb5xApY",
-      "txHash": "t3fsXRm3XMXH93HSsF3yWNDnjWDfX6DYi4DiHnpvicXAqu8z78faTvYBw9UGjodatZ9w4fPrys3WNMZHxqV41Jq",
-      "ts": 1798494737000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
       "dir": "sell",
-      "amount": 1167608.037211,
-      "usd": 5734.739936799287,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "4ubvw84dnzDYPpCevd4wCuvA8h4Yw9ayDxQwQjXWPJUuh4BFxJfKQG14ccz7HPQz7oGd2Ta2Bew281wiTkFqzsW2",
-      "ts": 1798527115000
+      "amount": 2106033.501735,
+      "usd": 5164.706986525187,
+      "trader": "EQEisvbRde5MXn8m8e6JfRNbUuKsqUv7HFojf2CE4nV3",
+      "txHash": "3EAy4CutMexLv1fjU8JCr1AMAce8cD7Gr2ZoQ6hybKX9if171QqTWPmGBBF9ANdREtnDDzVPFX8WQ9QP39dhkmhN",
+      "ts": 1798559397000
     },
     {
       "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 3410536.899753,
-      "usd": 5665.525560959516,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "24R97Muox9V3T2ZvuLThUfCB4YCHzHQxEojwwDT7B3ZLh2mojB3akayxioxQDK65c4NSwXDmowMNBD2aufN4HC1m",
-      "ts": 1798540355000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 3109787.007601,
-      "usd": 5655.659553304151,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "hLQzo8MWY6mrfQATY8ub3YBvZ5t7pMmwC3TbqkX5o4Xd4XMkg62k786qiuj7fBPB7YVwoFLHMbBUsiNfmEbHxRV",
-      "ts": 1798541030000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 2909920.329053,
-      "usd": 5647.774056097614,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "TdmP2QvDAkFfX1MPQ93VkpyA1WnrZdYQ3zhzV5xCehH6VueWFZpyQV5EJHGTMqYsUb3L5Dp7Xenq2oKBvyXFfiH",
-      "ts": 1798541229000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "buy",
-      "amount": 2679417.411123,
-      "usd": 5645.507920819173,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "3fH4qVcf7hc73jCq8E5d85rDse52mua3zMXUEvo7HbRzcfi49qn9Gk2xpjKFyMsJAAcFdqpbFSjikmmWG2iahFwW",
-      "ts": 1798541432000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
       "dir": "sell",
-      "amount": 2401554.146412,
-      "usd": 5071.648296803692,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "2Shy4kshqCBB8aeTJRz3yA5fnpV2smJkRcvSNRgYMRoqcmbWePvV6myGgt7nEoz9373QQwscvFihUdJjVmL6ig5B",
-      "ts": 1798541432000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "sell",
-      "amount": 3036686.112474,
-      "usd": 5061.075592352499,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "4tuLsso2gMo6mBSasDYeRZnGRXQc4ysjrt7sQc33q2Ftw4QsZmD5JLmpEyZdknsSuDXnM5eoQVogX5WQsBi6dLN",
-      "ts": 1798540355000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "sell",
-      "amount": 2769225.643651,
-      "usd": 5050.006429374101,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "4nRYSXUF3pWuAR7V6mCWs3d2Mt5BdrorbnuNuRgp83NTsHZnyLKydg2WHrrKRdub58Dk5FUg3tMRxAdDYjcVR5AN",
-      "ts": 1798541030000
-    },
-    {
-      "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "sell",
-      "amount": 2593006.733017,
-      "usd": 5046.671322333788,
-      "trader": "8xJGNXmqKDQA3HGkVWay9Gi7BRQQvgXjdkajDW3qb9hp",
-      "txHash": "3oNfCQu2dNh9kjZxJjUZ5hkVSZQTLTZT942JZa97NC7NzC5jYbvniL3H8dVMs7oMSRdL41AqaphvfANMTHNHMGHE",
-      "ts": 1798541229000
+      "amount": 2179851.946731,
+      "usd": 5044.832264582041,
+      "trader": "GnLzxgHKU78yozLRrQCemdj9GhkA5ogeZYxfB2fPYa2X",
+      "txHash": "4Ww34hGQHz48ZTGeaUEghCuqMKEvWLajJQDWXxygAWFt44NMxAi5DnVCTvbh2mq1PEWDFU8jAhUFczHR46A1sLmm",
+      "ts": 1798559238000
     },
     {
       "chain": "solana",
@@ -191,17 +70,6 @@
     },
     {
       "chain": "solana",
-      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-      "symbol": "2027",
-      "dir": "sell",
-      "amount": 10424167.469807,
-      "usd": 4769.732804713704,
-      "trader": "7dbdCXajsmki1h78XmLrXjyfKi3qjE1EQgJiLu2sTwT",
-      "txHash": "5yD8PuW7uDGxp1j73akzHQWMCj5Xewb6HULEQD1ETuWxbTCtQ72iU5NwrHXwqmwvTGL5ajsenndnoQ7Cm1qA494n",
-      "ts": 1798478553000
-    },
-    {
-      "chain": "solana",
       "token": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
       "symbol": "FIDEL",
       "dir": "buy",
@@ -210,6 +78,28 @@
       "trader": "5WigZKJ9WbgRRpTjZCKTsjgSNiqaqYUiyCeSqDsDYdp6",
       "txHash": "5AgsQVEQCwUGeCpeBjfJJqwgew7JCKUXWgE7yZ95afyu4YMzk6Hx5BonhF1wLz8RdLzmififpJGfWo4qsBnBFyWk",
       "ts": 1798530373000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "buy",
+      "amount": 2522623.627183,
+      "usd": 4697.761158921339,
+      "trader": "8ajPjkjee9HSscuytCcvDFtcX6r4WpPk8FbroMv8Wxu5",
+      "txHash": "3MFTJzephPsrEyQ1bHhnBpF9PNoQkcQaQbduRLUyYigcyZ8ZoohRR4pRfCfYRqsgkk6rPsrWAUXifW5Z1xCVdFEP",
+      "ts": 1798568843000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "buy",
+      "amount": 1535828.892593,
+      "usd": 4659.333962987031,
+      "trader": "EQEisvbRde5MXn8m8e6JfRNbUuKsqUv7HFojf2CE4nV3",
+      "txHash": "mKMhpJBr78FymMFMTRBMnLPayXM2q1dtMZFUPAKHnLmvAobjE6VSbC5gsLwFQjQh8AjnnQpzrYszbsqRBHArAzc",
+      "ts": 1798558295000
     },
     {
       "chain": "solana",
@@ -238,6 +128,17 @@
       "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
       "symbol": "KMNO",
       "dir": "sell",
+      "amount": 239750,
+      "usd": 4304.27299442136,
+      "trader": "3jHwQjfsALASmqvFmBo5hJJSL5ywmWtfC9EfKE1cE9be",
+      "txHash": "4ZBbP2PWqTcPM5M6Ss2BBzs6umJ2LX8fx3T7m9eHsTUYrPFCH4W5GJAd1vkh1QFoXBw9SpW8uyuQsTnFbbeNXLyF",
+      "ts": 1798547522000
+    },
+    {
+      "chain": "solana",
+      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "symbol": "KMNO",
+      "dir": "sell",
       "amount": 213961.713133,
       "usd": 4267.836419747653,
       "trader": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
@@ -257,14 +158,36 @@
     },
     {
       "chain": "solana",
-      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-      "symbol": "KMNO",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
       "dir": "sell",
-      "amount": 193972.031615,
-      "usd": 4089.815435574763,
-      "trader": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
-      "txHash": "51Hdzke8r4T3hFFA7ag4oDKFmJmk9MNv76D4SSoV9bU7hA3E9vPS1bKVwRZgGM6PafRddzMbFVzY2tMAX2vBYK3n",
-      "ts": 1798526822000
+      "amount": 1339194.937913,
+      "usd": 4242.520095646874,
+      "trader": "BmAWUXj69vv52K35G8yd7DphGSo219xp2i8eyTiSYBzR",
+      "txHash": "3XwryyzDuXvVtss4oqBsTvt6PQmZFxBKJrgPbpw6dtiC1J5MqF28mZh3bfq853qmyjVfkKA7535nBAoGWRu2WnAK",
+      "ts": 1798561923000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "buy",
+      "amount": 3065464.456043,
+      "usd": 4192.655953388648,
+      "trader": "MriyaNN8TMp6qRWjfr723PK7xgQK7yCt7Kg2v2PQu7X",
+      "txHash": "LZamxP3FRkQxRmVuRX8afQw7t56jgSnPTCa1z4EA18mHJspcBLQLiMc39HN2TYXW9GVnZiQZKy6wnSXwi3rnv5G",
+      "ts": 1798569211000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "sell",
+      "amount": 3591766.268894,
+      "usd": 4078.715568207099,
+      "trader": "EQEisvbRde5MXn8m8e6JfRNbUuKsqUv7HFojf2CE4nV3",
+      "txHash": "2U1mvDTZ6RVZ5mfsSUKFmTtf17xtE4YZkBD3QZmkQt2BY8WK4jBqGQbio7Ka5L1wZvwmNpw7zwDDxZjDnQnuEYzR",
+      "ts": 1798569294000
     },
     {
       "chain": "solana",
@@ -279,14 +202,14 @@
     },
     {
       "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
-      "dir": "sell",
-      "amount": 856670.374704,
-      "usd": 3939.259258626063,
-      "trader": "HBTTkHjcPMnzDYYnRDRoPFv2A6iLBgnMfBXhXYrYpeSK",
-      "txHash": "46eprZZmaVg2drtpww6tG5nRypLWUmmqGjQAn1YmNoLVe1xsSG7Y7Zuoghsr8FDMNZytv5BLQQNTVUsG2cqT2a73",
-      "ts": 1798527221000
+      "token": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "symbol": "Max",
+      "dir": "buy",
+      "amount": 4838716.778752,
+      "usd": 3949.824159025619,
+      "trader": "BAQYpRKsAjQhrQX9tyVUc9SjUm19CenqEV1Xk65Bm3e2",
+      "txHash": "4BXqzqJTrDC9M5fP79Az2aHQTswELrPweN9rryP8qjCZFHHXuU8gRsntXCxZhVtMiCzFWLW7FRkF9jEpNzskgpf5",
+      "ts": 1798566750000
     },
     {
       "chain": "solana",
@@ -301,36 +224,80 @@
     },
     {
       "chain": "solana",
-      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-      "symbol": "MEOWZILLA",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
       "dir": "sell",
-      "amount": 1507384.23055,
-      "usd": 3831.022983111607,
-      "trader": "8XonnLBp3iS5RxsEwpiyRRXgDSJrNrpFMVp9CfHCqfmA",
-      "txHash": "3RSM843tSz3NL3YfUTz3f5H98zD5TDqsjeY24kSdrseCm6uc72Eqm5Aerxa6PJoNNH88Fu3LkuoaaNECMdqjm6pj",
-      "ts": 1798528818000
+      "amount": 3013451.52866,
+      "usd": 3862.699455357434,
+      "trader": "BmAWUXj69vv52K35G8yd7DphGSo219xp2i8eyTiSYBzR",
+      "txHash": "5WuxmJdbb1NZ8WaxthNXZAjvu9opp4eDa6o88iwd4egvkbVSNApqi9U3g4du9xyMw1UwzKK1KQ6E9NcMdvRDaSQi",
+      "ts": 1798569269000
     },
     {
       "chain": "solana",
       "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
       "symbol": "2027",
       "dir": "buy",
-      "amount": 7834184.530618,
-      "usd": 3778.400188263254,
-      "trader": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
-      "txHash": "3oksbrtep2X2nGsLuJX5ratzbkSNQsRjBbE4Cu55n37tcXWvBV8k5Yg9vEJ3Co2UxYpNAj8U1P5JLKfQ98LxS6Qa",
-      "ts": 1798481190000
+      "amount": 2194300.513286,
+      "usd": 3846.5802290027377,
+      "trader": "3i51cKbLbaKAqvRJdCUaq9hsnvf9kqCfMujNgFj7nRKt",
+      "txHash": "dySegFC6mzQMZ2aeWAnaVYohACd5JZfZoPPCnBADuv6GN6Y5bGtnGxCY85mwdqgLJUa7PoXiVHcw8wcaszJGhBU",
+      "ts": 1798550508000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "buy",
+      "amount": 1536049.758914,
+      "usd": 3645.4270331032953,
+      "trader": "8ajPjkjee9HSscuytCcvDFtcX6r4WpPk8FbroMv8Wxu5",
+      "txHash": "4khwtLo964zd79Pwu8p8i1CV91nXtyWu1MhXv7JrGjt5PiZZENygZiELK1zXC7cUcReMNQAioiLikRSJLC8JCwPJ",
+      "ts": 1798557378000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "sell",
+      "amount": 1682086.190401,
+      "usd": 3639.0306685781998,
+      "trader": "FiWvjPAXT1PtspRngTz4Agp88HT1xshcAz5vXKWK3Mh4",
+      "txHash": "PXTjJtzaSbCKSV2MuCbtr5GVxVizvkGqJM6kLtHdBA1G8kYW5oTBSFc32jXqagAdnxACPGejfEFPyxLdYFiNQG9",
+      "ts": 1798557382000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "sell",
+      "amount": 1688956.793938,
+      "usd": 3624.907763729751,
+      "trader": "6rb7d5vpjJvZ6hsuKfPhjr6M5TVZksD3a9sbSAryWpnq",
+      "txHash": "4kRccLuE3rKiJAEagG6PVFiGf1cVbjFUxP1XVHq8WzXZYZLPrakGQRVYAj3NTgh3YJvVCnxCShwgEz9TRZ1eY2Mz",
+      "ts": 1798557358000
     },
     {
       "chain": "solana",
       "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
       "symbol": "KMNO",
-      "dir": "sell",
-      "amount": 179451.443509,
-      "usd": 3765.195131649307,
-      "trader": "GcSPcyxS59x7UHieNN5HpYshpGVmsC7JanNMBDypRGHt",
-      "txHash": "5ggPWrnnWLWjN4RPPPRmB1a44d3KfCrePZMqbHiWfxvoQG99kgtThRyig8ZeML2A1qsLJiAWeiJ9fJJjm6cTxZ1m",
-      "ts": 1798527005000
+      "dir": "buy",
+      "amount": 193782.268922,
+      "usd": 3593.126140358585,
+      "trader": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
+      "txHash": "4QLvq5TNmEn3yUmrm6XCoH38uGe8ifSYZJTdpghoVtzYp8wwfzHkDckVsAZiMZqNfyH1NMT2CPnYWDebFqHEz6Rt",
+      "ts": 1798554952000
+    },
+    {
+      "chain": "solana",
+      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "symbol": "KMNO",
+      "dir": "buy",
+      "amount": 199434.902697,
+      "usd": 3576.5372236501034,
+      "trader": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
+      "txHash": "5ZebeJPGfF5XMFsZX3kfUdN3Re7i4VWbyw8RZcqYzKy8xRDfRd7YWaUEN8o2kS65sCYEANACxUvZM8fAHpjdzLnA",
+      "ts": 1798547581000
     },
     {
       "chain": "solana",
@@ -348,22 +315,33 @@
       "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
       "symbol": "2027",
       "dir": "sell",
-      "amount": 4279598.324464,
-      "usd": 3373.4206146575634,
-      "trader": "9uGsPcu2a2hJ8XE7U1iqsof54GVTDBjMRoksLRGvTEzQ",
-      "txHash": "PKG51AqGHkJZt2dMUek9HNzGRXEPswQJioBHcDtbjcz7nhW1Yt2GpdwxbmwGvQoSMa5EqAExbYuKAm6gv9YESyb",
-      "ts": 1798495151000
+      "amount": 1323641.897654,
+      "usd": 3528.264401992062,
+      "trader": "C3MQHE4YkkuSakLd87vPM3DgUDNCFYgu99K4ZuBGsjDo",
+      "txHash": "RHHCmdKz2aphVbDPGSV5RZ8ZVQur4ixg45Qh3D6abjEGKyqxoq5sHQnE2evkZTQXcURmiJvNLqJ9ay3rF3JvXUX",
+      "ts": 1798559202000
     },
     {
       "chain": "solana",
-      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-      "symbol": "KMNO",
-      "dir": "buy",
-      "amount": 158319.955118,
-      "usd": 3323.223098062121,
-      "trader": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
-      "txHash": "3SW8RsF3NByLULJWq7GBAY6ZqgbEvqnsNxdyd4Uo3JPW5xQjiNoCVg6MnwCS8eDP8aMd5hxwUYrzXPefv1vR9S1c",
-      "ts": 1798527005000
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "sell",
+      "amount": 1989421.633776,
+      "usd": 3330.2742722027365,
+      "trader": "CJhf7uawjdHmxb3nrpLBcUcDzgiy1TWWiBbXtEjyjtRQ",
+      "txHash": "3ssrczHcgoeoojtUh7RJ6WF8F9bqJHdw8FxaqN3CMwjZ6tjpjv1HnauVtW2eob33mpGN1ZGvXq3hQWaV3NestNjQ",
+      "ts": 1798568820000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "sell",
+      "amount": 1753337.544277,
+      "usd": 3314.5864596349184,
+      "trader": "9W3UGUS3oVSBWtBvBMGegj3xT8Wqsiqs1cNRWbhzJnkj",
+      "txHash": "4GCVyYTkvU42bmgahvPgyos4WhYoNzUNXrnkUY9J2zyEWYomBdYiCcTVHUs94id8kmnSnv612KNVw9HWPfoGEzyN",
+      "ts": 1798568843000
     },
     {
       "chain": "solana",
@@ -389,6 +367,39 @@
     },
     {
       "chain": "solana",
+      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "symbol": "KMNO",
+      "dir": "sell",
+      "amount": 182739.61517,
+      "usd": 3292.6110476734034,
+      "trader": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+      "txHash": "4gqLyKXHPVcAAt9kudmE6ye6dMsWZCVmkszNwWUv363A7913KdCsntWuydk4Zd6tVgVSpqLcrjQfnLVgLb9V9Qft",
+      "ts": 1798548743000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "buy",
+      "amount": 1297098.638482,
+      "usd": 3286.3252750617908,
+      "trader": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
+      "txHash": "45vz16kfM9ji97USggzhbU69R1gEDrvyvhUmJxyAx8nBHWAAj7QSJDEDeszWe7pxTeQTWscX94TLjcpRP5SrWD6",
+      "ts": 1798558030000
+    },
+    {
+      "chain": "solana",
+      "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "dir": "sell",
+      "amount": 1530568.794025,
+      "usd": 3286.2684541180424,
+      "trader": "GeNH2iCTp3sQZjudjwDC5ZC3aGGMXLWBgTGwCJyXzbMf",
+      "txHash": "aJ4UY56x9fatPdzajyENqGnXn35ay6g2THurRFmfbViTLcLaZRUR8xeuNP2tMwasc3rcEpXjoUQu7R78Xx3dRRN",
+      "ts": 1798567721000
+    },
+    {
+      "chain": "solana",
       "token": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
       "symbol": "QUANT",
       "dir": "buy",
@@ -397,6 +408,17 @@
       "trader": "CNudZYFgpbT26fidsiNrWfHeGTBMMeVWqruZXsEkcUPc",
       "txHash": "4qNCQiuEwPvTa3ah57SvrCAijWbou4kCkWmLm32mWHCJUvt25xNkjhYfVtxaVMptaw3NMgYaMDG3cKW1uYaiBF81",
       "ts": 1798525753000
+    },
+    {
+      "chain": "solana",
+      "token": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "symbol": "Max",
+      "dir": "sell",
+      "amount": 17145908.841166,
+      "usd": 3268.936396097913,
+      "trader": "EP5vZSxiDMn2iJ3yoWHjzW12avYeK8kQaTNkb9EDbVsz",
+      "txHash": "3NGrnAVDwBdSMhSB69XjsYHVCM5nPPweaTGUk9TZJL13souia5tr5j2PVETk5nrD4xaNBUuzzZB6qmtr7tfXotnQ",
+      "ts": 1798485924000
     },
     {
       "chain": "solana",
@@ -419,28 +441,6 @@
       "trader": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
       "txHash": "3USHaTSaWWjCTerxk8sBLfnMHJH3mVJtEdduiKat4hcSuH3bMFtHPZoKMurLXCRq3kyLWqZSA4i6wrMQofegMZFi",
       "ts": 1798538669000
-    },
-    {
-      "chain": "solana",
-      "token": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-      "symbol": "KMNO",
-      "dir": "buy",
-      "amount": 170335.110287,
-      "usd": 3219.3044847607366,
-      "trader": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
-      "txHash": "9T3NGQNNoujgsYBVsXt3ccByxoqHs9X4EgeCJCZWXx5GMPH2YuHJrGsGFkDYdiRcFzqGqpGpNG94xXFVjdHmEZS",
-      "ts": 1798538669000
-    },
-    {
-      "chain": "solana",
-      "token": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-      "symbol": "FIDEL",
-      "dir": "sell",
-      "amount": 7399664.085569,
-      "usd": 3149.403639700898,
-      "trader": "83GYVJ2rmPsE59LongE4p5tX2kfudHrCZwR4xDk56XPq",
-      "txHash": "YLU1wqgNJop3ak2hM3qDX3ds1f6cwBjXD31z26pVs9TrQ6j9UeVxZZXJMLBCTCy4RMa21vpShR6jfEDBU2DiNaJ",
-      "ts": 1798519672000
     }
   ]
 }
